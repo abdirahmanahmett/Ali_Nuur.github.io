@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ALI_NUUR COMPANY</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: linear-gradient(135deg, #0a0a0a, #001f3f);
+      color: white;
+      overflow-x: hidden;
+    }
+
+    header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: rgba(0, 0, 0, 0.7);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 50px;
+      z-index: 100;
+      backdrop-filter: blur(8px);
+    }
+
+    header h1 {
+      font-size: 1.5rem;
+      color: #00ffff;
+      animation: glow 2s infinite alternate;
+    }
+
+    @keyframes glow {
+      from { text-shadow: 0 0 5px #00ffff; }
+      to { text-shadow: 0 0 20px #00ffff; }
+    }
+
+    nav a {
+      color: white;
+      margin-left: 25px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #00ffff;
+    }
+
+    section {
+      min-height: 100vh;
+      padding: 100px 10%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+
+    /* Home Section */
+    #home {
+      background: url('https://images.unsplash.com/photo-1535223289827-42f1e9919769?auto=format&fit=crop&w=1500&q=80') center/cover no-repeat;
+      color: white;
+      position: relative;
+    }
+
+    #home::after {
+      content: "";
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0, 0, 0, 0.6);
+    }
+
+    #home h2 {
+      font-size: 2.8rem;
+      margin-bottom: 20px;
+      z-index: 2;
+    }
+
+    #home p {
+      font-size: 1.2rem;
+      max-width: 700px;
+      z-index: 2;
+    }
+
+    #home .btn {
+      margin-top: 30px;
+      background: #00ffff;
+      color: black;
+      padding: 12px 30px;
+      border-radius: 30px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+      z-index: 2;
+    }
+
+    #home .btn:hover {
+      transform: scale(1.1);
+      background: #00ccff;
+    }
+
+    /* About Section */
+    #about {
+      background: #011627;
+    }
+
+    #about h2 {
+      font-size: 2rem;
+      color: #00ffff;
+      margin-bottom: 20px;
+    }
+
+    #about p {
+      max-width: 800px;
+      line-height: 1.8;
+    }
+
+    /* Courses Section */
+    #courses {
+      background: #001122;
+    }
+
+    #courses h2 {
+      font-size: 2rem;
+      color: #00ffff;
+      margin-bottom: 30px;
+    }
+
+    .course-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+
+    .course {
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 15px;
+      padding: 25px;
+      transition: 0.4s;
+      cursor: pointer;
+    }
+
+    .course:hover {
+      transform: translateY(-10px);
+      background: rgba(0, 255, 255, 0.15);
+    }
+
+    /* Gallery Section */
+    #gallery {
+      background: #000814;
+    }
+
+    #gallery h2 {
+      color: #00ffff;
+      margin-bottom: 20px;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .gallery-grid img {
+      width: 100%;
+      border-radius: 15px;
+      transition: 0.3s;
+    }
+
+    .gallery-grid img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 15px #00ffff;
+    }
+
+    /* Contact Section */
+    #contact {
+      background: #001a33;
+    }
+
+    #contact h2 {
+      color: #00ffff;
+      margin-bottom: 20px;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      width: 100%;
+      max-width: 500px;
+    }
+
+    form input, form textarea {
+      margin: 10px 0;
+      padding: 12px;
+      border: none;
+      border-radius: 10px;
+      outline: none;
+    }
+
+    form button {
+      background: #00ffff;
+      color: black;
+      padding: 12px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: 0.3s;
+      font-weight: bold;
+    }
+
+    form button:hover {
+      background: #00ccff;
+      transform: scale(1.05);
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #000;
+      font-size: 0.9rem;
+      color: #aaa;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>ALI_NUUR COMPANY</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#courses">Courses</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="home">
+    <h2>Welcom to Ali_nuur company</h2>
+    <p>At ALI_NUUR COMPANY, we make technology easy to learn for everyone — from beginners to professionals. Join us and shape the digital future of Somaliland.</p>
+    <button class="btn">Get Started</button>
+  </section>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>ALI_NUUR COMPANY is a tech-education platform based in hargeisa Somaliland. Our mission is to make learning technology simple, practical, and accessible. We provide modern training in programming, design, and innovation to prepare youth for the future.</p>
+  </section>
+
+  <section id="courses">
+    <h2>Our Courses</h2>
+    <div class="course-grid">
+      <div class="course"><h3>Web Development</h3><p>Learn to create responsive and dynamic websites using HTML, CSS, and JavaScript.</p></div>
+      <div class="course"><h3>Cybersecurity</h3><p>Understand how to protect systems and data from attacks and vulnerabilities.</p></div>
+      <div class="course"><h3>Artificial Intelligence</h3><p>Dive into AI concepts and machine learning to build intelligent solutions.</p></div>
+      <div class="course"><h3>Networking</h3><p>Master the fundamentals of network setup, maintenance, and troubleshooting.</p></div>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <h2>Our Gallery</h2>
+    <div class="gallery-grid">
+      <img src="https://images.unsplash.com/photo-1581090700227-1e37b190418e?auto=format&fit=crop&w=600&q=80" alt="">
+      <img src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?auto=format&fit=crop&w=600&q=80" alt="">
+      <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981d?auto=format&fit=crop&w=600&q=80" alt="">
+      <img src="https://images.unsplash.com/photo-1535223289827-42f1e9919769?auto=format&fit=crop&w=600&q=80" alt="">
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea rows="5" placeholder="Your Message"></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    © 2025 ALI_NUUR COMPANY — hargeisa Somaliland
+  </footer>
+</body>
+</html>
